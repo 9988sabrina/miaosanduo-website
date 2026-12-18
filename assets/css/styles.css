@@ -619,6 +619,18 @@ html[lang="zh-Hans"] .club h2 {
   font-size: 0.78rem;
 }
 
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+  margin-top: 0.35rem;
+}
+
+.card-actions .btn {
+  margin-top: 0;
+}
+
 .card-body .btn {
   margin-top: 0.35rem;
 }
@@ -1100,6 +1112,16 @@ html[lang="zh-Hans"] .club h2 {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   box-shadow: inset 0 -1px 0 var(--forest);
+}
+
+.bag-line .text-btn,
+.bag-line .pay-link {
+  display: block;
+  width: fit-content;
+}
+
+.bag-line .pay-link {
+  margin-top: 0.4rem;
 }
 
 .bag-empty {

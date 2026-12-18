@@ -1,6 +1,7 @@
 /**
  * Flagship collection. Copy is bilingual.
- * `id` must match a key in MSC_CONFIG.STRIPE_PAYMENT_LINKS.
+ * `id` must match a key in MSC_CONFIG.ETSY_LISTING_URLS
+ * and MSC_CONFIG.STRIPE_PAYMENT_LINKS.
  */
 window.MSC_PRODUCTS = [
   {
@@ -161,7 +162,7 @@ window.MSC_PRODUCTS = [
   {
     id: "msc-pleated-skirt",
     index: "06",
-    price: 42,
+    price: 48,
     sizes: ["XS", "S", "M", "L"],
     image: {
       webp: "assets/images/pleated-skirt.webp",
@@ -171,28 +172,28 @@ window.MSC_PRODUCTS = [
     },
     badge: { en: "NEW", zh: "球场新品" },
     name: {
-      en: "Miao Sando Club Pleated Tennis Skirt",
-      zh: "奶油白百褶网球裙",
+      en: "Performance Tennis Skort",
+      zh: "运动网球短裙裤",
     },
     note: {
-      en: "Cream with forest-green double stripe & embroidered cat crest",
-      zh: "奶油白底，森林绿双杠，刺绣猫咪队徽",
+      en: "White / True Navy · built-in shorts & pockets",
+      zh: "白 / 真海军蓝 · 内置短裤与口袋",
     },
-    color: { en: "Cream", zh: "奶油白" },
+    color: { en: "White / True Navy", zh: "白 / 真海军蓝" },
     description: {
-      en: "A cream pleated tennis skirt. Two forest-green stripes circle the hem, and the hip carries an embroidered crest of Miao Sando, lettered MIAO SANDO CLUB.",
-      zh: "奶油白百褶网球裙。裙摆两道森林绿条纹，髋侧刺绣喵三哆队徽，写着 MIAO SANDO CLUB。",
+      en: "A performance tennis skort with built-in shorts and pockets, in white and true navy. The hip carries an embroidered crest of Miao Sando, lettered MIAO SANDO CLUB.",
+      zh: "运动网球短裙裤，内置短裤与口袋，白色与真海军蓝。髋侧刺绣喵三哆队徽，写着 MIAO SANDO CLUB。",
     },
     points: [
-      { en: "Cream pleats with a smooth waistband", zh: "奶油白百褶，平滑腰头" },
-      { en: "Forest-green double stripe at the hem", zh: "裙摆森林绿双杠" },
-      { en: "Embroidered cat crest", zh: "刺绣猫咪队徽" },
+      { en: "Built-in shorts and pockets", zh: "内置短裤与口袋" },
+      { en: "White and true navy", zh: "白色与真海军蓝" },
+      { en: "Embroidered cat crest, MIAO SANDO CLUB", zh: "刺绣猫咪队徽，MIAO SANDO CLUB" },
     ],
   },
   {
     id: "msc-water-bottle",
     index: "07",
-    price: 38,
+    price: 42,
     sizes: ["32 oz"],
     image: {
       webp: "assets/images/water-bottle.webp",
