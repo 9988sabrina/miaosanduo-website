@@ -1,18 +1,26 @@
 /**
  * Miao Sando Tennis Club — checkout & club hooks.
  *
- * Leave a value as an empty string and the site stays in a clear
- * preview state. Paste a full https URL when that desk is ready.
+ * Live checkout is the PhoebieCreates Etsy shop. A product card, a
+ * one-piece bag, and each line in the bag open that piece’s listing.
+ * A bag with several pieces opens the shop.
  *
- * Stripe: one Payment Link per piece. If the link allows adjustable
- * quantity, the bag appends ?quantity= when the shopper asks for more
- * than one.
- *
- * Etsy: the shop home. A bag with several pieces uses this URL when
- * no single Stripe link can cover the whole bag.
+ * Stripe Payment Links stay optional. A listing URL above takes the
+ * checkout. Leave a Stripe value empty unless that desk should be used
+ * when its Etsy listing is blank.
  */
 window.MSC_CONFIG = {
-  ETSY_SHOP_URL: "",
+  ETSY_SHOP_URL: "https://www.etsy.com/shop/PhoebieCreates",
+
+  ETSY_LISTING_URLS: {
+    "msc-dad-hat": "https://www.etsy.com/listing/4643024993",
+    "msc-water-bottle": "https://www.etsy.com/listing/4643026869",
+    "msc-canvas-tote": "https://www.etsy.com/listing/4643031279",
+    "msc-tee-charcoal": "https://www.etsy.com/listing/4643034245",
+    "msc-tee-bone": "https://www.etsy.com/listing/4643022976",
+    "msc-vneck-sweatshirt": "https://www.etsy.com/listing/4643038567",
+    "msc-pleated-skirt": "https://www.etsy.com/listing/4643029688",
+  },
 
   STRIPE_PAYMENT_LINKS: {
     "msc-vneck-sweatshirt": "",

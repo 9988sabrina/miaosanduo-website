@@ -32,6 +32,7 @@
       "size.label": "Size",
       "size.hint": "Choose a size",
       "add": "Add to bag",
+      "buy": "Buy on Etsy",
       "details": "Details",
       "added": "Added to bag",
       "story.eyebrow": "The club",
@@ -93,12 +94,14 @@
       "bag.ship": "USD · Shipping is calculated at checkout.",
       "bag.checkout": "Checkout",
       "bag.etsy": "Continue on Etsy",
+      "bag.etsyPiece": "Buy this piece on Etsy",
       "bag.email": "Email this bag",
       "bag.previewKicker": "Checkout preview",
       "bag.preview":
         "This bag stays on your device. Online payment is not connected yet — the club will open Etsy or Stripe here once those links are in config.js.",
       "bag.liveStripe": "Opens Stripe for this piece.",
       "bag.liveEtsy": "Opens the Etsy shop so you can finish these pieces there.",
+      "bag.liveEtsyItem": "Opens this piece on Etsy.",
       "bag.liveMulti": "Each piece checks out on its own Stripe link.",
       "bag.payPiece": "Pay for this piece",
       "bag.close": "Close bag",
@@ -139,6 +142,7 @@
       "size.label": "尺码",
       "size.hint": "请选择尺码",
       "add": "加入购物袋",
+      "buy": "在 Etsy 购买",
       "details": "详情",
       "added": "已放入购物袋",
       "story.eyebrow": "俱乐部",
@@ -193,12 +197,14 @@
       "bag.ship": "美元 · 运费在结账时计算。",
       "bag.checkout": "去结账",
       "bag.etsy": "前往 Etsy",
+      "bag.etsyPiece": "在 Etsy 购买这一件",
       "bag.email": "把购物袋发给俱乐部",
       "bag.previewKicker": "结账预览",
       "bag.preview":
         "购物袋保存在这台设备上。在线付款尚未接通。在 config.js 填入 Etsy 或 Stripe 链接后，即可在这里结账。",
       "bag.liveStripe": "将打开这一件的 Stripe 结账。",
       "bag.liveEtsy": "将打开 Etsy 店铺，请在店内完成这些单品。",
+      "bag.liveEtsyItem": "将打开这一件的 Etsy 商品页。",
       "bag.liveMulti": "每一件使用各自的 Stripe 链接结账。",
       "bag.payPiece": "支付这一件",
       "bag.close": "关闭购物袋",
@@ -259,6 +265,27 @@
       out[key] = httpUrl(links[key]);
     });
     return out;
+  }
+
+  function etsyListings() {
+    const links = CONFIG.ETSY_LISTING_URLS || {};
+    const out = {};
+    Object.keys(links).forEach((key) => {
+      out[key] = httpUrl(links[key]);
+    });
+    return out;
+  }
+
+  function listingUrl(id) {
+    return etsyListings()[id] || "";
+  }
+
+  function externalLink(url, className, label) {
+    if (!url) return "";
+    return (
+      '<a class="' + className + '" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">' +
+      escapeHtml(label) + "</a>"
+    );
   }
 
   function withQuantity(url, qty) {
@@ -395,6 +422,8 @@
         : "";
       const hintHidden = state.sizeHint === product.id ? "" : " hidden";
       const needs = state.sizeHint === product.id ? " needs-size" : "";
+      const listing = listingUrl(product.id);
+      const addClass = listing ? "btn btn-ghost btn-block" : "btn btn-solid btn-block";
       return (
         '<article class="card">' +
         '<button type="button" class="card-media" data-details="' + product.id + '">' +
@@ -411,31 +440,38 @@
         '" aria-label="' + escapeHtml(t("size.label")) + '">' + sizes + "</div>" +
         '<p class="size-hint" data-hint-for="' + product.id + '"' + hintHidden + ">" +
         escapeHtml(t("size.hint")) + "</p>" +
-        '<button type="button" class="btn btn-solid btn-block" data-add="' + product.id + '">' +
+        '<div class="card-actions">' +
+        externalLink(listing, "btn btn-solid btn-block", t("buy")) +
+        '<button type="button" class="' + addClass + '" data-add="' + product.id + '">' +
         escapeHtml(t("add")) + "</button>" +
         '<button type="button" class="text-btn" data-details="' + product.id + '">' +
         escapeHtml(t("details")) + "</button>" +
-        "</div></article>"
+        "</div></div></article>"
       );
     }).join("");
   }
 
   function checkoutPlan() {
     const links = stripeMap();
-    const etsy = httpUrl(CONFIG.ETSY_SHOP_URL);
+    const listings = etsyListings();
+    const etsyShop = httpUrl(CONFIG.ETSY_SHOP_URL);
     const lines = state.bag.map((line) => {
       const product = productById(line.id);
       return {
         ...line,
         product,
         pay: withQuantity(links[line.id] || "", line.qty),
+        etsy: listings[line.id] || "",
       };
     });
+    if (lines.length === 1 && lines[0].etsy) {
+      return { mode: "etsy-item", url: lines[0].etsy, lines };
+    }
     if (lines.length === 1 && lines[0].pay) {
       return { mode: "stripe", url: lines[0].pay, lines };
     }
-    if (etsy) {
-      return { mode: "etsy", url: etsy, lines };
+    if (etsyShop && lines.length) {
+      return { mode: "etsy", url: etsyShop, lines };
     }
     if (lines.length > 1 && lines.every((line) => line.pay)) {
       return { mode: "stripe-multi", lines };
@@ -475,10 +511,10 @@
     root.innerHTML = plan.lines
       .map((line, index) => {
         const key = line.id + "::" + line.size;
-        const pay =
-          plan.mode === "stripe-multi" || (plan.mode === "preview" && line.pay)
-            ? '<a class="pay-link" href="' + escapeHtml(line.pay) + '" target="_blank" rel="noopener noreferrer">' +
-              escapeHtml(t("bag.payPiece")) + "</a>"
+        const pay = line.etsy
+          ? externalLink(line.etsy, "pay-link", t("bag.etsyPiece"))
+          : plan.mode === "stripe-multi" || (plan.mode === "preview" && line.pay)
+            ? externalLink(line.pay, "pay-link", t("bag.payPiece"))
             : "";
         return (
           '<article class="bag-line">' +
@@ -504,10 +540,13 @@
         '<a class="btn btn-solid btn-block" href="' + escapeHtml(plan.url) + '" target="_blank" rel="noopener noreferrer">' +
         escapeHtml(t("bag.checkout")) + "</a>" +
         '<p class="fine">' + escapeHtml(t("bag.liveStripe")) + "</p>";
+    } else if (plan.mode === "etsy-item") {
+      action =
+        externalLink(plan.url, "btn btn-solid btn-block", t("bag.checkout")) +
+        '<p class="fine">' + escapeHtml(t("bag.liveEtsyItem")) + "</p>";
     } else if (plan.mode === "etsy") {
       action =
-        '<a class="btn btn-solid btn-block" href="' + escapeHtml(plan.url) + '" target="_blank" rel="noopener noreferrer">' +
-        escapeHtml(t("bag.etsy")) + "</a>" +
+        externalLink(plan.url, "btn btn-solid btn-block", t("bag.etsy")) +
         '<p class="fine">' + escapeHtml(t("bag.liveEtsy")) + "</p>";
     } else if (plan.mode === "stripe-multi") {
       action = '<p class="fine">' + escapeHtml(t("bag.liveMulti")) + "</p>";
@@ -568,8 +607,11 @@
       '<div class="sizes' + (state.sizeHint === product.id ? " needs-size" : "") +
       '" role="group" aria-label="' + escapeHtml(t("size.label")) + '">' + sizes + "</div>" +
       '<p class="size-hint"' + hintHidden + ">" + escapeHtml(t("size.hint")) + "</p>" +
-      '<button type="button" class="btn btn-solid btn-block" data-add="' + product.id + '">' +
-      escapeHtml(t("add")) + "</button></div></div></div>";
+      '<div class="card-actions">' +
+      externalLink(listingUrl(product.id), "btn btn-solid btn-block", t("buy")) +
+      '<button type="button" class="' + (listingUrl(product.id) ? "btn btn-ghost btn-block" : "btn btn-solid btn-block") +
+      '" data-add="' + product.id + '">' +
+      escapeHtml(t("add")) + "</button></div></div></div></div>";
     modal.setAttribute("aria-labelledby", "modal-title");
   }
 
@@ -867,8 +909,8 @@
                 "@type": "Offer",
                 priceCurrency: "USD",
                 price: product.price,
-                availability: "https://schema.org/PreOrder",
-                url: "https://miaosanduo.com/#collection",
+                availability: "https://schema.org/InStock",
+                url: listingUrl(product.id) || "https://miaosanduo.com/#collection",
               },
             },
           })),

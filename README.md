@@ -25,16 +25,15 @@ Open `http://127.0.0.1:4173/`.
 
 ## Checkout
 
-Edit `config.js`:
+Live checkout is Etsy, shop [PhoebieCreates](https://www.etsy.com/shop/PhoebieCreates). Edit `config.js`:
 
-- `ETSY_SHOP_URL` — the Etsy shop, used when the bag needs a shop checkout.
-- `STRIPE_PAYMENT_LINKS` — one Payment Link per product id.
+- `ETSY_SHOP_URL` — the Etsy shop. A bag with more than one piece opens this URL.
+- `ETSY_LISTING_URLS` — one live listing per product id. Buy on a product card, Checkout for a one-piece bag, and each line in the bag open that listing.
+- `STRIPE_PAYMENT_LINKS` — optional. Used only when that piece has no Etsy listing.
 - `COMMUNITY_FORM_ENDPOINT` — optional JSON endpoint for the club list.
-- `CONTACT_EMAIL` — used by the bag’s email action.
+- `CONTACT_EMAIL` — used if a bag has nowhere to check out.
 
-Leave a URL empty and the bag stays in a preview state: the order remains on the device, and the shopper can email it. A single linked piece opens Stripe. Several pieces open Etsy when that shop URL is set, or one Stripe link per piece when every piece has one.
-
-Product names, prices, sizes, and bilingual copy live in `products.js`. An `id` there must match a key in `STRIPE_PAYMENT_LINKS`.
+Product names, prices, sizes, and bilingual copy live in `products.js`. An `id` there must match a key in `ETSY_LISTING_URLS`.
 
 ## Club
 
