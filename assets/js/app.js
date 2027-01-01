@@ -6,9 +6,10 @@
     en: {
       "meta.title": "Miao Sando Tennis Club · 喵三哆网球俱乐部",
       "meta.description":
-        "Miao Sando Tennis Club — cream and forest court clothes, kept by his sister, and a Xiaohongshu club for players. 喵三哆网球俱乐部。",
+        "Miao Sando Tennis Club — Seoul edition court clothes, kept by his sister, and a Xiaohongshu club for players. 喵三哆网球俱乐部。",
       "brand.name": "Miao Sando",
       "brand.sub": "Tennis Club",
+      "nav.lookbook": "Lookbook",
       "nav.collection": "Collection",
       "nav.story": "Story",
       "nav.club": "The Club",
@@ -16,31 +17,59 @@
       "nav.menu": "Menu",
       "lang.group": "Language",
       "hero.alt":
-        "Miao Sando, a pure-white cat with sapphire eyes, sits on a tennis-court bench beside his sister in a cream knit.",
-      "hero.eyebrow": "Est. 2026 · Court Club",
+        "Miao Sando, a pure-white cat with deep sapphire-blue eyes, sits on a tennis-court bench beside his sister in a cream cropped V-neck and forest-green cap.",
+      "hero.eyebrow": "Seoul Edition · 2026",
       "hero.line1": "Miao Sando",
       "hero.line2": "Tennis Club",
       "hero.lede":
-        "Cream knits, forest stripes, and a pure-white captain with sapphire eyes. Court clothes kept by his sister.",
+        "A Seoul tennis editorial for cream knits, forest stripes, and a pure-white little brother with sapphire eyes. Court clothes kept by his sister.",
       "hero.shop": "Shop the collection",
+      "hero.lookbook": "View the lookbook",
       "hero.join": "Join the club",
-      "hero.caption": "Miao Sando and his sister · the sunny side of the bench",
-      "col.eyebrow": "07 — Flagship",
-      "col.title": "The Collection",
+      "hero.caption": "Big sister and little brother · the sunny side of the bench",
+      "look.eyebrow": "Seoul Lookbook · 韩版穿搭画报",
+      "look.title": "Looks 01–04",
+      "look.dek":
+        "Four Korean-fit studies from the bench: cropped knit, ringer tee, knife pleats, and the court carry. Each look opens the matching piece.",
+      "look.1alt": "Look 01: sister in a Seoul boxy cropped V-neck sweatshirt beside Miao Sando.",
+      "look.1tag": "Seoul boxy crop",
+      "look.1title": "Cropped V-Neck Sweatshirt",
+      "look.1note": "Dropped shoulder, short hem, forest-and-ivory V. Worn with the pleated skirt and the canvas tote.",
+      "look.2alt": "Look 02: sister in a Korean fitted ringer baby tee holding Miao Sando.",
+      "look.2tag": "Korean fitted ringer",
+      "look.2title": "Fitted Ringer Baby Tee",
+      "look.2note": "Close shoulder, forest collar and cuff, a small court mark. The cream court-tee study for rally days.",
+      "look.3alt": "Look 03: sister in a Seoul high-waist knife-pleated tennis skort with Miao Sando.",
+      "look.3tag": "High-waist knife pleat",
+      "look.3title": "Pleated Tennis Skort",
+      "look.3note": "A high waist, sharp ivory pleats, and a forest hem stripe. Built for the bench and the first serve.",
+      "look.4alt": "Look 04: washed forest cap, espresso-trim canvas tote, and ivory 32oz tumbler with Miao Sando.",
+      "look.4tag": "Cap · tote · tumbler",
+      "look.4title": "Court Carry",
+      "look.4note": "Washed low-profile cap, structured espresso-trim canvas tote, and a matte ivory 32oz tumbler.",
+      "look.shop": "Shop this look",
+      "look.shopTees": "Shop the court tees",
+      "look.shopHat": "Shop the cap",
+      "look.shopTote": "Shop the tote",
+      "look.shopBottle": "Shop the tumbler",
+      "col.eyebrow": "07 — Seoul Collection",
+      "col.title": "Shop the 7-Piece Collection",
       "col.dek":
-        "Seven pieces for the bench, the rally, and the walk home. Cut in cream and forest, finished when you order.",
+        "Seven pieces for the bench, the rally, and the walk home. Korean-fit cream and forest, finished when you order. Checkout stays on Etsy.",
+      "col.shopAll": "Visit PhoebieCreates on Etsy",
       "size.label": "Size",
       "size.hint": "Choose a size",
       "add": "Add to bag",
       "buy": "Buy on Etsy",
       "details": "Details",
       "added": "Added to bag",
-      "story.eyebrow": "The club",
-      "story.title": "The captain and his sister",
+      "story.alt": "Miao Sando and his sister on the club bench in cream and forest.",
+      "story.eyebrow": "Brand story · 品牌故事",
+      "story.title": "Miao Sando and his sister’s tennis club",
       "story.quote": "He keeps the sunny side of the bench. She keeps the club.",
       "story.body":
-        "Miao Sando is a pure-white male cat with deep sapphire-blue eyes. He is the quiet captain of this court. His big sister — the club’s owner — cuts the clothes, writes the notes, and keeps the rally plan. The club is the two of them: a cat on the bench, and the sister who runs the court.",
-      "fact.1k": "The captain",
+        "Miao Sando is a pure-white male cat with deep sapphire-blue eyes. He is the quiet little brother of this court. His big sister — the club’s owner — cuts the clothes, writes the notes, and keeps the rally plan. The club is the two of them: a younger brother on the bench, and the sister who runs the court.",
+      "fact.1k": "The little brother",
       "fact.1v": "Pure white",
       "fact.2k": "His eyes",
       "fact.2v": "Sapphire",
@@ -109,7 +138,7 @@
       "modal.close": "Close details",
       "modal.color": "Color",
       "footer.blurb":
-        "Court clothes for a pure-white cat and his sister. A tennis club on the court and on Xiaohongshu.",
+        "Seoul edition court clothes for a pure-white little brother and his sister. A tennis club on the court and on Xiaohongshu.",
       "footer.visit": "Visit",
       "footer.contact": "Contact",
       "footer.rights": "© 2026 Miao Sando Tennis Club",
@@ -119,38 +148,66 @@
     zh: {
       "meta.title": "喵三哆网球俱乐部 · Miao Sando Tennis Club",
       "meta.description":
-        "喵三哆网球俱乐部 — 奶油白与森林绿的球场衣橱，由他的姐姐操持，也是小红书上的网球社区。",
+        "喵三哆网球俱乐部 — 韩系高定复古网球衣橱，由姐姐操持，也是小红书上的网球社区。",
       "brand.name": "喵三哆",
       "brand.sub": "网球俱乐部",
+      "nav.lookbook": "画报",
       "nav.collection": "系列",
       "nav.story": "故事",
       "nav.club": "俱乐部",
       "nav.bag": "购物袋",
       "nav.menu": "菜单",
       "lang.group": "语言",
-      "hero.alt": "纯白、蓝宝石眼的喵三哆，坐在网球场长椅上，旁边是穿着奶油针织的姐姐。",
-      "hero.eyebrow": "创立于 2026 · 球场俱乐部",
+      "hero.alt": "纯白、深蓝宝石眼的喵三哆，坐在网球场长椅上，旁边是穿着奶油短款 V 领与森林绿帽的姐姐。",
+      "hero.eyebrow": "首尔系列 · 2026",
       "hero.line1": "喵三哆",
       "hero.line2": "网球俱乐部",
-      "hero.lede": "奶油针织、森林绿条纹，和一位深蓝宝石眼的纯白队长。球场上的衣服，由他的姐姐操持。",
-      "hero.shop": "选购本季",
+      "hero.lede": "韩系网球画报：奶油针织、森林绿条纹，和一位深蓝宝石眼的纯白弟弟。球场上的衣服，由姐姐操持。",
+      "hero.shop": "选购系列",
+      "hero.lookbook": "查看画报",
       "hero.join": "加入俱乐部",
-      "hero.caption": "喵三哆与姐姐 · 长椅上有太阳的那一侧",
-      "col.eyebrow": "07 — 主打",
-      "col.title": "本季单品",
-      "col.dek": "七件单品，给长椅、对拉，和散场回家的路。奶油与森林绿，下单后再完成。",
+      "hero.caption": "姐姐与弟弟 · 长椅上有太阳的那一侧",
+      "look.eyebrow": "Seoul Lookbook · 韩版穿搭画报",
+      "look.title": "LOOK 01–04",
+      "look.dek": "四则韩版廓形：短款针织、滚边短 T、压褶裙，和球场随行。每一则都通向对应单品。",
+      "look.1alt": "LOOK 01：姐姐穿着韩版落肩短款 V 领卫衣，喵三哆坐在旁边。",
+      "look.1tag": "韩版落肩短款",
+      "look.1title": "短款 V 领卫衣",
+      "look.1note": "落肩、短下摆、森林绿与象牙色 V 领。配压褶裙与帆布托特。",
+      "look.2alt": "LOOK 02：姐姐穿着韩版正肩修身滚边短 T，抱着喵三哆。",
+      "look.2tag": "韩版正肩滚边",
+      "look.2title": "修身滚边短 T",
+      "look.2note": "正肩修身，森林绿领口与袖口，小小的球场记号。对拉日的奶油短 T。",
+      "look.3alt": "LOOK 03：姐姐穿着韩系高腰压褶网球裙，喵三哆坐在脚边。",
+      "look.3tag": "高腰压褶",
+      "look.3title": "压褶网球裙",
+      "look.3note": "高腰、利落象牙褶，下摆一道森林绿。给长椅，也给第一发。",
+      "look.4alt": "LOOK 04：水洗森林绿帽、浓缩咖镶边帆布托特、奶油白 32oz 保温壶，以及喵三哆。",
+      "look.4tag": "帽 · 托特 · 保温壶",
+      "look.4title": "球场随行",
+      "look.4note": "水洗低顶帽、挺括浓缩咖镶边帆布托特，和磨砂奶油白 32oz 保温壶。",
+      "look.shop": "选购这一则",
+      "look.shopTees": "选购球场短 T",
+      "look.shopHat": "选购帽子",
+      "look.shopTote": "选购托特",
+      "look.shopBottle": "选购保温壶",
+      "col.eyebrow": "07 — 首尔系列",
+      "col.title": "选购七件套",
+      "col.dek": "七件单品，给长椅、对拉，和散场回家的路。韩版奶油与森林绿，下单后再完成。结账仍在 Etsy。",
+      "col.shopAll": "前往 Etsy 店铺 PhoebieCreates",
       "size.label": "尺码",
       "size.hint": "请选择尺码",
       "add": "加入购物袋",
       "buy": "在 Etsy 购买",
       "details": "详情",
       "added": "已放入购物袋",
-      "story.eyebrow": "俱乐部",
-      "story.title": "队长，与他的姐姐",
+      "story.alt": "喵三哆与姐姐，在俱乐部的长椅上，奶油白与森林绿。",
+      "story.eyebrow": "品牌故事 · Brand story",
+      "story.title": "喵三哆和姐姐的网球俱乐部",
       "story.quote": "长椅上有太阳的那一侧是他的。俱乐部是姐姐的。",
       "story.body":
-        "喵三哆是一只纯白、深蓝宝石眼的男猫，这座球场上最安静的队长。他的姐姐，也是女主人，负责衣服、笔记和涨球计划。俱乐部就是他们：长椅上的猫，和操持球场的姐姐。",
-      "fact.1k": "队长",
+        "喵三哆是一只纯白、深蓝宝石眼的男猫，这座球场上最安静的弟弟。他的姐姐，也是俱乐部主人，负责衣服、笔记和涨球计划。俱乐部就是他们：长椅上的弟弟，和操持球场的姐姐。",
+      "fact.1k": "弟弟",
       "fact.1v": "纯白",
       "fact.2k": "眼睛",
       "fact.2v": "蓝宝石",
@@ -211,7 +268,7 @@
       "bag.qty": "数量",
       "modal.close": "关闭详情",
       "modal.color": "颜色",
-      "footer.blurb": "给一只纯白的猫和他的姐姐的球场衣服。球场上，也在小红书上的网球俱乐部。",
+      "footer.blurb": "给纯白弟弟和姐姐的首尔系列球场衣服。球场上，也在小红书上的网球俱乐部。",
       "footer.visit": "逛逛",
       "footer.contact": "联系",
       "footer.rights": "© 2026 喵三哆网球俱乐部",
@@ -820,6 +877,21 @@
     });
   }
 
+  function wireListings() {
+    $$("[data-listing]").forEach((link) => {
+      const url = listingUrl(link.dataset.listing);
+      if (url) link.href = url;
+    });
+  }
+
+  function wireShopLinks() {
+    const shop = httpUrl(CONFIG.ETSY_SHOP_URL);
+    if (!shop) return;
+    $$("[data-shop-link]").forEach((link) => {
+      link.href = shop;
+    });
+  }
+
   async function copyText(text) {
     try {
       await navigator.clipboard.writeText(text);
@@ -965,6 +1037,8 @@
       if (!link.dataset.keepText) link.textContent = email;
     });
     wireHashtags();
+    wireListings();
+    wireShopLinks();
     applyStaticI18n();
     renderProducts();
     renderBag();
